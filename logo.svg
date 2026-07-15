@@ -1,0 +1,11 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="sparkbin logo">
+  <rect width="128" height="128" rx="24" fill="#2f2a25"/>
+  <g>
+    <rect x="24"  y="78" width="14" height="26" rx="3" fill="#8bab7a"/>
+    <rect x="43"  y="60" width="14" height="44" rx="3" fill="#b7ab6f"/>
+    <rect x="62"  y="40" width="14" height="64" rx="3" fill="#d8b06a"/>
+    <rect x="81"  y="54" width="14" height="50" rx="3" fill="#cf8f6a"/>
+    <rect x="100" y="70" width="14" height="34" rx="3" fill="#c0705f"/>
+  </g>
+  <rect x="24" y="104" width="90" height="4" rx="2" fill="#6f6559"/>
+</svg>
